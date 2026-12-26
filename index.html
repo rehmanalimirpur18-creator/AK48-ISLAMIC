@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AK48 ISLAMIC</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#02120a;color:#fff;padding-bottom:20px}
+.top{background:#000;padding:15px;text-align:center;border-bottom:3px solid #00d26a;position:sticky;top:0;z-index:99}
+.top h1{color:#00d26a;font-size:24px}
+.engine{margin:12px;background:#fff;border-radius:25px;display:flex;overflow:hidden;border:2px solid #00d26a}
+.engine input{flex:1;padding:13px 15px;border:none;outline:none;font-size:16px;color:#000}
+.engine button{padding:13px 18px;border:none;background:#00d26a;font-weight:bold;font-size:16px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 12px}
+.chips button{padding:8px 14px;border-radius:20px;border:1px solid #00d26a;background:#071a10;color:#fff;white-space:nowrap}
+.card{margin:12px;background:#071a10;border:1px solid #00d26a;border-radius:15px;padding:15px}
+.card h3{color:#ffd700;margin-bottom:10px}
+.namaz{display:flex;justify-content:space-between;padding:10px 5px;border-bottom:1px solid #222}
+.namaz b{color:#00ff88}
+.duaBox{background:#fff;color:#111;border-radius:15px;padding:18px;text-align:center;margin:12px}
+.btn{padding:10px 20px;border:none;background:#0a7a3a;color:#fff;border-radius:20px;font-weight:bold;margin-top:10px}
+.footer{text-align:center;color:#888;font-size:12px;margin-top:15px}
+</style>
+</head>
+<body>
+
+<div class="top">
+<h1>🕌 AK48 ISLAMIC</h1>
+<div class="engine">
+<input id="search" placeholder="Likho... dua, namaz, hadees...">
+<button onclick="doSearch()">🔍</button>
+</div>
+</div>
+
+<div class="chips">
+<button onclick="filter('namaz')">🕋 Namaz</button>
+<button onclick="filter('dua')">🤲 Dua</button>
+<button onclick="filter('hadees')">📖 Hadees</button>
+<button onclick="filter('tasbeeh')">📿 Tasbeeh</button>
+<button onclick="filter('all')">✨ Sab</button>
+</div><div class="card" id="sec-namaz">
+<h3>🕋 Namaz Times - Peshawar</h3>
+<div class="namaz"><span>🌅 Fajr</span><b>05:15 AM</b></div>
+<div class="namaz"><span>☀️ Zuhar</span><b>12:15 PM</b></div>
+<div class="namaz"><span>🌇 Asr</span><b>03:45 PM</b></div>
+<div class="namaz"><span>🌆 Maghrib</span><b>05:25 PM</b></div>
+<div class="namaz"><span>🌙 Isha</span><b>06:50 PM</b></div>
+</div><div class="duaBox" id="sec-dua">
+<h3 style="color:#0a7a3a">🤲 Aaj Ki Dua</h3>
+<p id="duaText">Rabbana Aatina Fid Dunya Hasanah, Wa Fil Akhirati Hasanah, Wa Qina Azaban Naar</p>
+<small id="duaTar">Ae Allah humein duniya aur akhirat mein bhalai de</small><br>
+<button class="btn" onclick="nextDua()">Agli Dua ➡️</button>
+</div><div class="card">
+<h3>📖 Quran - Ayat + Tarjuma</h3>
+<p style="line-height:2">
+<b>1. Surah Baqarah 152:</b><br>
+Fazkuruni Azkurkum Washkuruli Wa La Takfurun<br><small>Tarjuma: Tum mujhe yaad karo, main tumhe yaad karunga, mera shukar karo, na-shukri na karo.</small><br><br>
+<b>2. Surah Baqarah 186:</b><br>Wa Iza Sa'alaka Ibadi Anni Fa Inni Qareeb<br><small>Tarjuma: Jab mere bande mujh se poochain to main qareeb hun, dua qubool karta hun.</small><br><br>
+<b>3. Surah Rahman:</b><br>Fabbi Ayyi Aala'i Rabbikuma Tukazziban<br><small>Tarjuma: Tum apne Rab ki kon kon si ne'mat ko jhutlao ge?</small><br><br>
+<b>4. Surah Yaseen 82:</b><br>Innama Amruhu Iza Arada Shay'an An Yaqoola Lahu Kun Fayakoon<br><small>Tarjuma: Jab Allah kisi cheez ka irada karta hai to kehta hai HO JA, to wo ho jati hai.</small><br><br>
+<b>5. Surah Al-Imran 139:</b><br>Wa La Tahinu Wa La Tahzanu Wa Antumul A'launa In Kuntum Mu'mineen<br><small>Tarjuma: Gham na karo, kamzor na paro, tum hi buland rahoge agar tum momin ho.</small>
+</p>
+</div><div class="card">
+<h3>📖 10 Bari Hadees</h3>
+<p style="line-height:2">
+1. Amal ka daromadar niyyat par hai. (Bukhari)<br>
+2. Tum mein se behtareen wo hai jo apne ghar walon ke liye behtareen hai. (Tirmizi)<br>
+3. Jo shakhs logon ka shukar ada nahi karta, wo Allah ka bhi shukar nahi karta. (Abu Dawood)<br>
+4. Momin wo hai jiske haath aur zubaan se doosre musalman mehfooz rahain. (Bukhari)<br>
+5. Allah ke nazdeek sab se pyara amal wo hai jo waqt par namaz parhna hai. (Bukhari)<br>
+6. Jhoot se bacho, jhoot burai ki taraf le jata hai. (Muslim)<br>
+7. Sab se bara jihad apne nafs se jihad hai.<br>
+8. Maa ke qadmon tale jannat hai. (Nasai)<br>
+9. Jo rahem nahi karta, us par rahem nahi kiya jayega.<br>
+10. Saaf suthra rehna imaan ka hissa hai.
+</p>
+</div><div class="card">
+<h3>📖 Kahani - Hazrat Musa (AS) Aur Firaun</h3>
+<p style="line-height:1.9">
+Firaun bahut zalim badshah tha, wo kehta tha MAIN HI KHUDA HUN!<br><br>
+Allah ne Hazrat Musa ko bheja, unke haath me asa (lathi) thi. Jab Musa ne asa phenka to wo bara saanp ban gaya!<br><br>
+Firaun ne jadugar bulaye, lekin Musa ka mojza sab se bara tha.<br><br>
+Aakhir me Musa apni qoum ko le kar samundar ki taraf gaye. Allah ne samundar ko 2 hisson me kar diya, Musa guzar gaye, Firaun doob gaya!<br><br>
+<b>Sabaq:</b> Zulm kitna bhi bara ho, Allah ki madad se haar jata hai. Kabhi haar mat maano!
+</p>
+</div><div class="card">
+<h3>📖 Kahani - Hazrat Yusuf (AS)</h3>
+<p style="line-height:1.9">
+Yusuf (AS) ko unke bhaiyon ne kuwen me phenk diya, phir Misr me ghulam bana kar bech diya.<br><br>
+Lekin Yusuf ne sabar kiya, kabhi Allah se shikwa nahi kiya.<br><br>
+Aakhir me Allah ne unko Misr ka Wazeer bana diya! Wahi bhai jinon ne zulm kiya tha, wo hi unke samne jhuk gaye.<br><br>
+<b>Sabaq:</b> Sabar ka phal hamesha meetha hota hai. Agar tum par zulm ho raha hai to sabar karo, Allah tumhe bara banayega!
+</p>
+</div><div class="card">
+<h3>📖 Kahani - Hazrat Ibrahim (AS) Aur Aag</h3>
+<p style="line-height:1.9">
+Namrud ne Ibrahim (AS) ko aag me phenk diya kyun ke wo ek Allah ko maante the.<br><br>
+Lekin Allah ne aag ko hukm diya:<br><b>"Ae Aag! Ibrahim par thandi aur salamti wali ban ja!"</b><br><br>
+Aag thandi ho gayi! Ibrahim ko kuch nahi hua.<br><br>
+<b>Sabaq:</b> Jab tum haq par ho, to duniya ki sab se bari aag bhi tumhara kuch nahi bigaar sakti!
+</p>
+</div><div class="card">
+<h3>🤲 10 Mashhoor Duain</h3>
+<p style="line-height:2">
+1. <b>Subah Ki Dua:</b> Allahumma Bika Asbahna Wa Bika Amsaina<br>
+2. <b>Sone Ki Dua:</b> Allahumma Bismika Amutu Wa Ahya<br>
+3. <b>Khane Ki Dua:</b> Bismillahi Wa Ala Barakatillah<br>
+4. <b>Safar Ki Dua:</b> Subhanallazi Sakhkhara Lana Haza<br>
+5. <b>Pareshani Ki Dua:</b> Ya Hayyu Ya Qayyum Bi Rahmatika Astaghees<br>
+6. <b>Ilm Ki Dua:</b> Rabbi Zidni Ilma<br>
+7. <b>Maa Baap Ki Dua:</b> Rabbir Hamhuma Kama Rabbayani Sagheera<br>
+8. <b>Maghfirat Ki Dua:</b> Astaghfirullahal Azeem<br>
+9. <b>Rizq Ki Dua:</b> Allahumma Inni As'aluka Rizqan Tayyiba<br>
+10. <b>Jannat Ki Dua:</b> Allahumma Inni As'alukal Jannat
+</p>
+</div><div class="card">
+<h3>🕌 Namaz Ka Tarika - Chota Guide</h3>
+<p style="line-height:2">
+<b>Wuzu:</b> Pehle niyyat, phir haath, munh, baazu, sar ka masah, paon dho.<br>
+<b>Niyyat:</b> Dil me niyyat karo kis namaz ki hai.<br>
+<b>Takbeer:</b> Allahu Akbar keh kar haath bandho.<br>
+<b>Qirat:</b> Surah Fatiha + koi Surah parho.<br>
+<b>Ruku:</b> Subhana Rabbiyal Azeem - 3 baar<br>
+<b>Sajda:</b> Subhana Rabbiyal A'la - 3 baar<br>
+<b>Tashahhud:</b> Attahiyyatu Lillahi... parho.<br>
+<b>Salam:</b> Assalamu Alaikum Wa Rahmatullah - dono taraf.
+</p>
+</div><div class="card">
+<h3>🌙 Islam Ke 5 Arkaan</h3>
+<p style="line-height:2">
+<b>1. Kalma:</b> Allah ek hai, Muhammad (SAW) uske Rasool hain.<br>
+<b>2. Namaz:</b> Din me 5 waqt namaz farz hai.<br>
+<b>3. Roza:</b> Ramzan me roza rakhna farz hai.<br>
+<b>4. Zakat:</b> Maal ka 2.5% gareebon ko dena.<br>
+<b>5. Hajj:</b> Jo taqat rakhta hai, us par zindagi me ek baar Hajj farz hai.
+</p>
+</div><div class="card">
+<h3>💚 Maa Baap Ka Haq</h3>
+<p style="line-height:1.9">
+Quran kehta hai: Maa Baap ke saath husn-e-sulook karo, unko UFF tak na kaho.<br><br>
+Maa ne 9 mahine pet me rakha, 2 saal doodh pilaya.<br>
+Baap ne sari zindagi mehnat kar ke tumhe paala.<br><br>
+<b>Aaj ka kaam:</b> Aaj Maa ko ek baar keh do - "Maa, main tum se mohabbat karta hun" ❤️<br>
+Allah tumhe iska ajar dega!
+</p>
+</div><div class="card" style="text-align:center;background:#0a2e1a">
+<h3>🔥 AK48 Motivation</h3>
+<p style="line-height:1.9;font-size:17px">
+Bhai! Tum Rehman Ali ho, AK-RAPPER48 STUDIO ke CEO!<br>
+Tum haarne ke liye paida nahi hue.<br>
+Aaj se 5 waqt namaz, roz ek Hadees, roz ek Dua - yehi tumhari kamyabi hai!<br><br>
+<b>InshaAllah Ek Din Tumhara Naam Poori Duniya Janegi!</b>
+</p>
+</div>
+<div class="footer">© 2026 AK48 ISLAMIC | CEO Rehman Ali | Peshawar 🇵🇰</div>
