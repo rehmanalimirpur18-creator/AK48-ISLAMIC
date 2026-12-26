@@ -154,3 +154,331 @@ Aaj se 5 waqt namaz, roz ek Hadees, roz ek Dua - yehi tumhari kamyabi hai!<br><b
 </p>
 </div>
 <div class="footer">© 2026 AK48 ISLAMIC | CEO Rehman Ali | mirpur ajk 🇵🇰</div>
+<script>
+function doSearch(){
+  let q = document.getElementById("search").value.toLowerCase().trim();
+  if(!q){ alert("Kuch likho pehle!"); return; }
+  let cards = document.querySelectorAll(".card, .duaBox");
+  let found = 0;
+  cards.forEach(c=>{
+    let txt = c.innerText.toLowerCase();
+    if(txt.includes(q)){ c.style.display="block"; found++; }
+    else { c.style.display="none"; }
+  });
+  if(found==0){
+    alert("Ye nahi mila: "+q+" | Sab wapis dikha raha hun");
+    cards.forEach(c=>c.style.display="block");
+  } else {
+    alert(found+" cheezain mil gayi: "+q);
+  }
+  window.scrollTo(0,200);
+}
+function filter(t){
+  let cards = document.querySelectorAll(".card, .duaBox");
+  if(t=="all"){ cards.forEach(c=>c.style.display="block"); return; }
+  cards.forEach(c=>{
+    let txt = c.innerText.toLowerCase();
+    if(txt.includes(t)) c.style.display="block";
+    else c.style.display="none";
+  });
+}
+    </script><div class="card" id="story1">
+<h3>📖 BARI STORY - Hazrat Muhammad (SAW) Ki Zindagi</h3>
+<p style="line-height:2;font-size:16px">
+<b>PART 1 - Paidaish:</b><br>
+Hazrat Muhammad (SAW) Makkah me paida hue, saal 571, jise Aam-ul-Feel kehte hain.<br>
+Aapke Walid ka naam Abdullah tha, jo paidaish se pehle hi wafat pa gaye the.<br>
+Aapki Walida ka naam Amina tha.<br>
+Aapko doodh pilane wali Halima Saadia thi, jo Bani Saad se thi.<br><br>
+
+<b>PART 2 - Bachpan:</b><br>
+Bachpan me hi aap Sadiq aur Ameen ke naam se mashhoor ho gaye.<br>
+Log apni amanatain aapke paas rakhte the, kyun ke aap kabhi jhoot nahi bolte the.<br>
+Aap khel me bhi kabhi jhoot nahi bolte the, kabhi kisi ko takleef nahi dete the.<br>
+Aap yateem the, lekin Allah ne aapko sab se bara banaya.<br><br>
+
+<b>PART 3 - Pehli Wahi:</b><br>
+Jab aapki umar 40 saal hui, to Ghaar-e-Hira me pehli Wahi aayi.<br>
+Jibraeel (AS) aaye aur kaha: IQRA! Parho!<br>
+Aap ne kaha: Main parhna nahi janta.<br>
+Phir kaha: IQRA BISMIRABBIKAL LAZI KHALAQ<br>
+Yani Parho apne Rab ke naam se jis ne paida kiya.<br>
+Yehi Surah Alaq ki pehli 5 Ayat thi.<br><br>
+
+<b>PART 4 - ZulM Aur Sabar:</b><br>
+Jab aap ne Islam ki dawat di, to Makkah ke logon ne zulm kiya.<br>
+Aap par pathar mare, kachra phenka, lekin aap ne kabhi bad-dua nahi di.<br>
+Aap ne kaha: Ae Allah! Inko hidayat de, ye nahi jaante.<br>
+Taif me jab aap gaye to bachon ne pathar mare, paon se khoon behne laga.<br>
+Farishta aaya, kaha: Hukum do to pahar gira dun!<br>
+Aap ne kaha: Nahi! Ho sakta hai inki aulaad imaan le aaye.<br><br>
+
+<b>PART 5 - Hijrat:</b><br>
+Phir Allah ke hukum se aap ne Madina ki taraf Hijrat ki.<br>
+Hazrat Abu Bakr (RA) aapke saath the.<br>
+Ghaar-e-Saur me 3 din chupe rahe, makri ne jaala bana diya.<br>
+Dushman wapis chale gaye, Allah ne hifazat ki.<br>
+Madina me sab ne aapka isteqbal kiya, Tal'al Badru Alaina parha.<br><br>
+
+<b>PART 6 - Madina Me:</b><br>
+Madina me aap ne pehli Masjid banayi - Masjid-e-Nabvi.<br>
+Muhajir aur Ansar ko bhai bhai bana diya.<br>
+Aap ne sab se pehle Azaan shuru karwayi, Hazrat Bilal (RA) ne pehli Azaan di.<br>
+Aap apne haath se kaam karte the, apne kapre khud seete the, apni bakri ka doodh khud nikalte the.<br><br>
+
+<b>PART 7 - Akhlaq:</b><br>
+Aap kabhi kisi se naraz nahi hote the.<br>
+Aap bachon se mohabbat karte the, unko salam karte the.<br>
+Aap gareebon ke saath baith kar khana khate the.<br>
+Aap ne kabhi kisi naukar ko daanta nahi.<br>
+Aap ki biwi Hazrat Ayesha (RA) kehti hain: Aap ka akhlaq Quran tha.<br><br>
+
+<b>PART 8 - Aakhri Khutba:</b><br>
+Hajjatul Wida me aap ne farmaya:<br>
+"Ae logon! Arabi ko Ajmi par, gore ko kaale par koi fazeelat nahi, sab barabar hain."<br>
+"Aurton ke saath acha sulook karo."<br>
+"Maine tumhare paas 2 cheezain chori hain - Quran aur Sunnat, inko pakro ge to kabhi gumrah nahi hoge."<br><br>
+
+<b>PART 9 - Wafat:</b><br>
+Aap 63 saal ki umar me Madina me wafat pa gaye.<br>
+Poori ummat ro padi.<br>
+Lekin aapki taleem aaj bhi zinda hai.<br><br>
+
+<b>SABAQ:</b><br>
+1. Kabhi jhoot mat bolo.<br>
+2. Sabar karo, gussa mat karo.<br>
+3. Maa Baap ki khidmat karo.<br>
+4. Gareebon ki madad karo.<br>
+5. Namaz kabhi mat choro.<br><br>
+<b>Ye story apne doston ko zaroor bhejo, sawab milega!</b>
+</p>
+</div><div class="card" id="story2">
+<h3>📖 BARI STORY - Hazrat Yusuf (AS) - Sabar Ki Kahani</h3>
+<p style="line-height:2;font-size:16px">
+<b>Khwab:</b><br>
+Yusuf ne khwab dekha: 11 sitare, chand aur suraj unko sajda kar rahe hain.<br>
+Unke Walid Yaqoob (AS) ne kaha: Beta ye khwab kisi ko mat batana, bhai jalan karenge.<br><br>
+
+<b>Kuwen Me:</b><br>
+Bhaiyon ne jalan me Yusuf ko kuwen me phenk diya.<br>
+Yusuf chota sa bacha tha, ro raha tha, lekin Allah ne kaha: Ghabrao mat, main tumhare saath hun.<br>
+Ek qafla aaya, unhon ne Yusuf ko nikala aur Misr me bech diya.<br><br>
+
+<b>Misr Me Ghulami:</b><br>
+Misr ke Aziz ne Yusuf ko khareeda, apne ghar me rakha.<br>
+Yusuf jawaan hue, bahut khoobsurat the.<br>
+Zulekha ne unko gunah ki taraf bulaya, lekin Yusuf ne kaha: Main Allah se darta hun!<br>
+Jhoota ilzaam laga kar Yusuf ko Jail me daal diya gaya.<br><br>
+
+<b>Jail Me:</b><br>
+Jail me bhi Yusuf ne sabar kiya, logon ko Allah ki taraf bulate rahe.<br>
+2 qaidiyon ne khwab dekha, Yusuf ne unki tabeer batayi, dono sach ho gayi.<br><br>
+
+<b>Badshah Ka Khwab:</b><br>
+Badshah ne khwab dekha: 7 moti gaayen, 7 patli gaayen unko kha rahi hain.<br>
+Kisi ko samajh nahi aaya, Yusuf ko bulaya gaya.<br>
+Yusuf ne kaha: 7 saal khushhali hogi, phir 7 saal qehat hoga, anaaj jama karo.<br>
+Badshah khush ho gaya, Yusuf ko Wazeer bana diya!<br><br>
+
+<b>Bhaiyon Ki Wapsi:</b><br>
+Qehat me bhai anaaj lene aaye, Yusuf ko pehchana nahi.<br>
+Yusuf ne unko pehchan liya, lekin kuch nahi kaha.<br>
+Aakhir me Yusuf ne kaha: Main hi Yusuf hun, jisko tum ne kuwen me phenka tha.<br>
+Bhai ro pade, maafi mangi.<br>
+Yusuf ne kaha: Aaj tum par koi pakar nahi, Allah tumhe maaf kare.<br><br>
+
+<b>SABAQ:</b><br>
+Tum par kitna bhi zulm ho, sabar karo.<br>
+Allah sabar karne walon ko Wazeer bana deta hai!<br>
+Maaf karna sab se bari bahaduri hai.
+</p>
+</div><div class="card">
+<h3>📖 Hadees - Maa Baap</h3>
+<p style="line-height:2">
+1. Maa ke qadmon tale Jannat hai. (Nasai)<br>
+2. Baap Jannat ka darmiyani darwaza hai. (Tirmizi)<br>
+3. Jo shakhs Maa Baap ki khidmat karega, wo kabhi nakaam nahi hoga.<br>
+4. Maa Baap ko UFF tak kehna bhi gunah hai. (Quran)<br>
+<b>Dua:</b> Rabbir Hamhuma Kama Rabbayani Sagheera
+</p>
+</div><div class="card">
+<h3>📖 Hadees - Namaz</h3>
+<p style="line-height:2">
+1. Namaz Deen ka sutoon hai. (Baihaqi)<br>
+2. Sab se pehle Qayamat me Namaz ka hisab hoga. (Tirmizi)<br>
+3. Jo 5 waqt namaz parhega, Allah uske gunah maaf kar dega.<br>
+4. Fajr ki 2 sunnat duniya aur jo kuch usme hai, us se behtar hai. (Muslim)<br>
+<b>Ayat:</b> Innas Salata Tanha Anil Fahshai Wal Munkar - Namaz behayai se rokti hai.
+</p>
+</div><div class="card">
+<h3>📖 Hadees - Sabar Aur Shukar</h3>
+<p style="line-height:2">
+1. Sabar roshni hai. (Muslim)<br>
+2. Allah sabar karne walon ke saath hai. (Quran 2:153)<br>
+3. Jo shukar karta hai, Allah usko aur deta hai.<br>
+4. Mushkil ke saath aasani hai. (Quran 94:6)<br>
+<b>Dua:</b> Ya Hayyu Ya Qayyum Bi Rahmatika Astaghees
+</p>
+</div><div class="card">
+<h3>🤲 Subah Sham Ki Duain</h3>
+<p style="line-height:2">
+<b>Subah:</b> Allahumma Bika Asbahna Wa Bika Amsaina Wa Bika Nahya Wa Bika Namutu<br>
+<b>Sham:</b> Amsaina Wa Amsal Mulku Lillah<br>
+<b>Sone Se Pehle:</b> Allahumma Bismika Amutu Wa Ahya<br>
+<b>Uthne Par:</b> Alhamdu Lillahil Lazi Ahyana Ba'da Ma Amatana
+</p>
+</div><div class="card">
+<h3>📖 Story - Hazrat Umar (RA) - Insaaf</h3>
+<p style="line-height:1.9">
+Umar (RA) raat ko gali me ghoomte the, dekhte the koi bhooka to nahi.<br>
+Ek raat ek aurat ne dekha, bachay bhook se ro rahe hain, handi me pathar ubaal rahi hai.<br>
+Umar ne apne kandhe par aata uthaya, khud paka kar bachon ko khilaya.<br>
+Logon ne kaha: Ameer-ul-Momineen aap kyun? Umar ne kaha: Qayamat me mujh se poocha jayega!<br><br>
+<b>Sabaq:</b> Bara wo nahi jo kursi par baithe, bara wo hai jo logon ki khidmat kare!
+</p>
+</div><div class="card">
+<h3>📖 Story - Hazrat Ali (RA) - Bahaduri</h3>
+<p style="line-height:1.9">
+Jang-e-Khaibar me koi qila fateh nahi ho raha tha.<br>
+Nabi (SAW) ne farmaya: Kal jhanda usko dunga jisse Allah aur uska Rasool mohabbat karte hain.<br>
+Subah Ali (RA) ko jhanda mila, unki aankh dukh rahi thi.<br>
+Nabi (SAW) ne apna luaab lagaya, aankh theek ho gayi.<br>
+Ali (RA) ne qila fateh kar liya!<br><br>
+<b>Sabaq:</b> Allah ki mohabbat sab se bari taqat hai!
+</p>
+</div><div class="card">
+<h3>🕌 Jummah Mubarak - Special</h3>
+<p style="line-height:2">
+<b>Jummah Ki Sunnatain:</b><br>
+1. Ghusl karna<br>
+2. Achay kapre pehenna<br>
+3. Khushboo lagana<br>
+4. Surah Kahf parhna<br>
+5. Durood zyada parhna<br>
+<b>Durood:</b> Allahumma Salli Ala Muhammadin Wa Ala Aali Muhammad
+</p>
+</div><div class="card">
+<h3>📖 Ayat - Rizq Ke Liye</h3>
+<p style="line-height:2">
+<b>Ayat:</b> Wa Ma Min Dabbah Fil Ardi Illa Alallahi Rizquha<br>
+<b>Tarjuma:</b> Zameen par koi janwar aisa nahi jiska rizq Allah ke zimme na ho.<br><br>
+<b>Hadees:</b> Agar tum Allah par sahi tawakkul karo, to wo tumhe aise rizq dega jaise parindon ko deta hai, subah bhooke nikalte hain, sham pet bhar kar aate hain.
+</p>
+</div><div class="card">
+<h3>🤲 Toba Ki Dua</h3>
+<p style="line-height:2">
+Astaghfirullaha Rabbi Min Kulli Zambin Wa Atoobu Ilaih<br><br>
+Allah kehta hai: Ae mere banday! Agar tumhare gunah aasman tak bhi pohunch jayain, phir tum maafi mango to main maaf kar dunga.<br><br>
+<b>Aaj hi toba karo, kal ka pata nahi!</b>
+</p>
+</div><div class="card" style="text-align:center;background:#0a2e1a">
+<h3>🇵🇰 AJK Ke Liye Dua</h3>
+<p style="line-height:1.9">
+Ya Allah! Mirpur, Azad Kashmir ko abad rakh.<br>
+Ya Allah! Rehman Ali ko kamyab kar.<br>
+Ya Allah! Is Website ko parhne wale har bande ki dua qubool kar, Ameen 🤲<br><br>
+<b>AK48 ISLAMIC - Mirpur AJK Zindabad!</b>
+</p>
+</div><div class="card">
+<h3>⏳ Qayamat Kya Hai?</h3>
+<p style="line-height:1.9">
+Qayamat wo din hai jab ye duniya khatam ho jayegi.<br>
+Sooraj maghrib se niklega, zameen phat jayegi, pahar rooi ki tarah ur jayenge.<br>
+Har insaan ko Allah ke samne khara hona hoga, apne amal ka hisab dena hoga.<br><br>
+<b>Ayat:</b> Izas Zulzilatil Ardu Zilzalaha - Jab zameen apne zalzalon se hila di jayegi.<br>
+<b>Sabaq:</b> Duniya aarzi hai, akhirat hamesha ki hai. Aaj hi tayari karo!
+</p>
+</div><div class="card">
+<h3>🔥 Qayamat Ki Choti Nishaniyan</h3>
+<p style="line-height:2">
+1. Ilm uth jayega, jahalat phail jayegi.<br>
+2. Sharab aam ho jayegi.<br>
+3. Zina aam ho jayega.<br>
+4. Maa Baap ki na-farmani hogi.<br>
+5. Jhoot bolna aam ho jayega.<br>
+6. Ameer gareeb ka farq barh jayega.<br>
+7. Masjidain khoobsurat hongi, lekin namazi kam honge.<br>
+8. Waqt jaldi guzrega, saal mahine jaisa lagega.<br><br>
+<b>Hadees:</b> Nabi (SAW) ne farmaya ye sab Qayamat ki nishaniyan hain.
+</p>
+</div><div class="card">
+<h3>⚡ Qayamat Ki Bari Nishaniyan - 10</h3>
+<p style="line-height:2">
+1. <b>Dajjal ka aana</b> - Sab se bara fitna<br>
+2. <b>Hazrat Isa (AS) ka aana</b> - Dajjal ko qatal karenge<br>
+3. <b>Yajooj Majooj ka nikalna</b><br>
+4. <b>Dabbat-ul-Arz</b> - Ek janwar jo baat karega<br>
+5. <b>Sooraj ka Maghrib se nikalna</b> - Uske baad toba band<br>
+6. <b>Dhuan (Dukhan)</b> - Poori duniya me dhuan<br>
+7. <b>3 bare zalzale</b> - Mashriq, Maghrib, Arab me<br>
+8. <b>Aag ka nikalna</b> - Jo logon ko hashar ki taraf le jayegi
+</p>
+</div><div class="card">
+<h3>👁️ Dajjal - Sab Se Bara Fitna</h3>
+<p style="line-height:1.9">
+Dajjal ek aankh se kana hoga, uske maathe par KAFIR likha hoga.<br>
+Wo kehega MAIN KHUDA HUN! Uske paas jannat aur dozakh jaisa dhoka hoga.<br>
+Wo murdon ko zinda karne ka dawa karega, barish barsayega.<br>
+Jo us par imaan le aayega, wo barbad ho jayega.<br><br>
+<b>Bachne Ka Tarika:</b> Surah Kahf ki pehli 10 Ayat yaad karo, roz parho!<br>
+<b>Hadees:</b> Jo Surah Kahf ki pehli 10 Ayat yaad karega, wo Dajjal se mehfooz rahega. (Muslim)
+</p>
+</div><div class="card">
+<h3>🕋 Hazrat Isa (AS) Dobara Aayenge</h3>
+<p style="line-height:1.9">
+Qayamat se pehle Hazrat Isa (AS) aasman se Damishq ki masjid ke minaar par utrenge.<br>
+Wo Dajjal ko qatal karenge.<br>
+Wo 40 saal hukumat karenge, duniya me aman ho jayega.<br>
+Sher aur bakri ek saath charenge, koi zulm nahi hoga.<br>
+Phir wo wafat payenge, aur musalman unki namaz-e-janaza parhenge.<br><br>
+<b>Sabaq:</b> Haq hamesha jeetega, batil hamesha haarega!
+</p>
+</div><div class="card">
+<h3>🌋 Yajooj Majooj</h3>
+<p style="line-height:1.9">
+Ye bahut taqatwar qoum hai, Zulqarnain ne unko deewar ke peeche band kiya tha.<br>
+Qayamat se pehle wo deewar toot jayegi, wo poori duniya me phail jayenge.<br>
+Wo samundar ka pani pee jayenge, sab kuch kha jayenge.<br>
+Phir Allah un par ek bimari bhejega, sab ek saath mar jayenge.<br><br>
+<b>Ayat:</b> Surah Kahf me inka zikr hai.
+</p>
+</div><div class="card">
+<h3>⚖️ Hashar Ka Din - Hisab Kitab</h3>
+<p style="line-height:1.9">
+Us din har shakhs ko apna Nama-e-Amaal milega.<br>
+Kisi ka Daayein haath me - Wo Jannati hoga, khush hoga!<br>
+Kisi ka Baayein haath me - Wo pareshan hoga.<br>
+Zubaan band ho jayegi, haath paon gawahi denge.<br>
+Zarra barabar neki bhi dikhayi jayegi, zarra barabar burai bhi.<br><br>
+<b>Ayat:</b> Faman Ya'mal Misqala Zarratin Khairan Yarah - Jis ne zarra barabar neki ki, wo usko dekh lega.
+</p>
+</div><div class="card">
+<h3>🌉 Pul-Sirat - Baal Se Bareek Pul</h3>
+<p style="line-height:1.9">
+Jahannam ke upar ek pul hai, baal se zyada bareek, talwar se zyada tez.<br>
+Nek log bijli ki tarah guzar jayenge.<br>
+Kuch hawa ki tarah, kuch ghode ki tarah.<br>
+Gunahgar phisal kar Jahannam me gir jayenge.<br><br>
+<b>Bachne Ka Tarika:</b> 5 waqt namaz, sach bolna, Maa Baap ki khidmat, gareebon ki madad.
+</p>
+</div><div class="card">
+<h3>🌴 Jannat - Kya Hoga Wahan?</h3>
+<p style="line-height:2">
+1. Doodh aur shehed ki nehrain<br>
+2. Kabhi bhook nahi, kabhi pyaas nahi<br>
+3. Kabhi burhapa nahi, hamesha jawani<br>
+4. Har khwahish poori hogi<br>
+5. Allah ka deedar - Sab se bari naimat!<br><br>
+<b>Hadees:</b> Jannat me aisi naimatain hain jo na kisi aankh ne dekhi, na kaan ne suni.
+</p>
+</div><div class="card">
+<h3>🔥 Jahannam Se Kaise Bachain?</h3>
+<p style="line-height:2">
+1. 5 waqt namaz kabhi mat choro<br>
+2. Jhoot, gheebat, chughli se bacho<br>
+3. Maa Baap ko dukh mat do<br>
+4. Roz Astaghfar parho<br>
+5. Har raat sone se pehle toba karo<br><br>
+<b>Dua:</b> Allahumma Ajirni Minan Naar - Ae Allah mujhe aag se bacha (7 baar Fajr aur Maghrib ke baad)
+</p>
+</div>
